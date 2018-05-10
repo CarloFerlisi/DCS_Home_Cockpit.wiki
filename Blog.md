@@ -11,4 +11,6 @@ Using the tutorial on the Teensy website (https://www.pjrc.com/teensy/td_joystic
 The Teensy is detected as a Joystick in Windows' joy.cpl program, as well as in DCS (see images).
 The process was (surprisingly) straightforward. I'm now expecting the Hardware design to be the more difficult part of this project.
 
-![DCS Integration](/Images/DCS_Integration.jpg)
+[Hello Joy.cpl](https://raw.githubusercontent.com/wiki/CarloFerlisi/DCS_Home_Cockpit/Videos/JoyCpl.mp4)
+
+![DCS Integration](https://raw.githubusercontent.com/wiki/CarloFerlisi/DCS_Home_Cockpit/Images/DCS_Integration.jpg)
